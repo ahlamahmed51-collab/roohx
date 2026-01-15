@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://roohx.pages.dev/sitemap.xml
